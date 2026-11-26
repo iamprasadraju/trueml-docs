@@ -1,0 +1,9 @@
+<div class="bz-footer-copyright">
+  {%- if show_copyright and copyright -%}
+    {% set year, name = copyright.split(", ", 1) %}
+    {% set author, role = name.split(" (", 1) %}
+    <p class="bz-copyright">
+      © Copyright {{ year|e }}, <a href="https://github.com/iamprasadraju">{{ author|e }}</a> ({{ role|e }}
+    </p>
+  {%- endif -%}
+</div>

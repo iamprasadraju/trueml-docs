@@ -1,6 +1,6 @@
 # TrueML Docs
 
-Documentation for [TrueML](https://github.com/iamprasadraju/trueml), built with Sphinx and the Read the Docs theme.
+Documentation for [TrueML](https://github.com/iamprasadraju/trueml), built with Sphinx and the [Breeze theme](https://sphinx-breeze-theme.readthedocs.io/).
 
 ## Requirements
 
@@ -30,6 +30,7 @@ trueml-docs/
 │   ├── source/
 │   │   ├── conf.py
 │   │   ├── index.rst
+│   │   ├── getting-started.rst
 │   │   ├── _static/
 │   │   └── _templates/
 │   ├── build/
@@ -44,6 +45,7 @@ trueml-docs/
 - `docs/build/` — generated HTML output.
 - `docs/source/conf.py` — Sphinx settings, including the theme.
 - `docs/source/index.rst` — documentation homepage.
+- `docs/source/getting-started.rst` — getting started page.
 - `pyproject.toml` — project metadata and dependencies.
 - `uv.lock` — locked dependency versions for reproducible environments.
 
@@ -87,16 +89,16 @@ Then rebuild using the HTML build command above.
 
 ## Configuration
 
-The Read the Docs theme is configured in `docs/source/conf.py`:
+The Breeze theme is configured in `docs/source/conf.py`:
 
 ```python
-html_theme = "sphinx_rtd_theme"
+html_theme = "breeze"
 ```
 
 The required packages are managed through `uv`:
 
 ```bash
-uv add --dev sphinx sphinx-rtd-theme sphinx-autobuild
+uv add --dev sphinx-breeze-theme sphinx-autobuild
 ```
 
 If the project is documentation-only, `pyproject.toml` should include:
@@ -183,7 +185,7 @@ uv run sphinx-build -b html . ../build
 | Task | Command |
 |---|---|
 | Install dependencies | `uv sync` |
-| Add documentation dependencies | `uv add --dev sphinx sphinx-rtd-theme sphinx-autobuild` |
+| Add documentation dependencies | `uv add --dev sphinx-breeze-theme sphinx-autobuild` |
 | Start live preview | `uv run sphinx-autobuild docs/source docs/build` |
 | Build HTML | `uv run sphinx-build -b html docs/source docs/build` |
 | Clean build output | `uv run sphinx-build -M clean docs/source docs/build` |
