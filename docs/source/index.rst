@@ -10,7 +10,9 @@ Instead, TrueML provides the primitive mathematical operations (forward passes, 
 If you are a student learning how gradients flow, a researcher auditing an optimization landscape, or a practitioner who wants a maximally transparent baseline before layering complexity, TrueML is built for you.Welcome to the TrueML documentation.
 
 .. toctree::
-   :maxdepth: 2
+   :maxdepth: 1
 
    installation
    getting-started
+   api-documentation
+   mathematics

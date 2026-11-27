@@ -28,8 +28,8 @@ exclude_patterns = []
 html_theme = "breeze"
 html_static_path = ["_static"]
 html_css_files = ["assets/header-logo.css"]
-pygments_light_style = "github-light"
-pygments_dark_style = "github-dark"
+pygments_light_style = "xcode"
+pygments_dark_style = "nord"
 html_theme_options = {
     "external_links": [
         {
